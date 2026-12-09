@@ -1,28 +1,34 @@
 # 📊 Dashboard de Vendas no Excel
 
-## 📌 Entendendo o Desafio
-O objetivo deste desafio é criar um **dashboard de vendas**, com foco na **organização, tratamento e visualização de dados**.  
-A proposta é transformar dados brutos em **informações visuais claras e úteis**, permitindo uma análise eficiente do desempenho de vendas e apoiando a **tomada de decisão baseada em dados**.
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
----
+Desafio da **DIO**: transformar dados brutos de vendas em um **dashboard** claro e interativo no Excel, apoiando a tomada de decisão baseada em dados.
 
-## 🎯 Objetivo do Projeto
-Desenvolver um dashboard interativo no **Microsoft Excel**, capaz de apresentar indicadores de vendas de forma clara, intuitiva e visualmente organizada.
+## 🎯 Objetivo
 
----
+Apresentar os principais indicadores de vendas de forma visual, intuitiva e organizada, em uma única tela.
 
 ## 🛠️ O que foi feito
+
 - Importação e análise da base de dados fornecida
 - Tratamento e organização das informações
-- Criação de tabelas dinâmicas
-- Desenvolvimento de gráficos e indicadores visuais
-- Construção de um dashboard final consolidando os principais insights de vendas
+- Tabelas dinâmicas para consolidar os números
+- Gráficos, indicadores e segmentações de dados
+- Dashboard final reunindo os principais insights de vendas
+
+## 📂 Estrutura do repositório
+
+```text
+dio-lab-dash-excel
+ ├── README.md
+ ├── data.xlsx        # base de dados de vendas
+ └── dashboard.xlsx   # dashboard finalizado
+```
+
+## ▶️ Como abrir
+
+Baixe o repositório e abra `dashboard.xlsx` no Microsoft Excel (2016 ou superior) ou no Excel Online.
 
 ---
 
-## 📂 Estrutura do Repositório
-```text
-📁 dashboard-vendas-excel
- ├── README.md
- ├── base.xlsx
- └── dashboard_xbox_finalizado.xlsx
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
